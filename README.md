@@ -177,4 +177,6 @@ Mesajlar sunucu üzerinden dağıtılır; gönderen de kendi mesajını sunucuda
 - Kullanıcı adı dışında kimlik doğrulama (parola vb.) yoktur.
 - Tek bir sohbet odası vardır; mesajlar sunucuda saklanmaz, sonradan bağlanan kullanıcı önceki mesajları görmez.
 - İnternet üzerinden (farklı ağlardan) bağlanmak için modemde port yönlendirme gerekir; bu ödevde denenmemiştir.
-- Yalnızca IPv4 adresleri listelenir.
+- Yalnızca IPv4 adresleri listelenir
+
+
